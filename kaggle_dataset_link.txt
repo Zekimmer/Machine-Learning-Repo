@@ -1,0 +1,6 @@
+Kaggle Dataset Link:
+https://www.kaggle.com/datasets/aiexplorer77/gaming-vs-academic-performance
+
+Dataset selected: Gaming Academic Performance Dataset
+Local dataset file: Gaming_Academic_Performance.csv
+Prediction task: Classify student stress level as Low, Medium, or High using gaming behavior, study habits, sleep, attendance, device usage, reaction time, addiction score, and grades.

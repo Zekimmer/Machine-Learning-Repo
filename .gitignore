@@ -1,0 +1,6 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+LabExercise7_KNN_Pipeline_executed_check.ipynb
